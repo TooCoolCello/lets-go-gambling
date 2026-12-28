@@ -1,0 +1,30 @@
+# The sample Let's Go Gambling! Game API addon (API.md): its own mod, built on com.letsgogambling.api alone.
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+[[mods]]
+modId="coinflip"
+version="1.0.0"
+displayName="Coin Flip (a Let's Go Gambling! sample addon)"
+authors="TooCoolCello"
+description='''
+A coin-flip table for Let's Go Gambling!: heads or tails, 1.98x, provably fair. The Game API's sample addon.
+'''
+[[dependencies.coinflip]]
+    modId="letsgogambling"
+    type="required"
+    versionRange="[1.0.0,)"
+    ordering="AFTER"
+    side="BOTH"
+[[dependencies.coinflip]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.coinflip]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"

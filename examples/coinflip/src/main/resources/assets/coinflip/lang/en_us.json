@@ -1,0 +1,14 @@
+{
+  "block.coinflip.coin_flip_table": "Coin Flip Table",
+  "game.letsgogambling.coin_flip": "Coin Flip",
+  "bet.coinflip.coin_flip.heads": "Heads",
+  "bet.coinflip.coin_flip.tails": "Tails",
+  "button.coinflip.flip": "Flip",
+  "phase.coinflip.coin_flip.flip": "The coin is in the air",
+  "coinflip.heads": "HEADS",
+  "coinflip.tails": "TAILS",
+  "hud.coinflip.flips": "Last flips",
+  "hud.coinflip.count": "Heads %s  ·  Tails %s",
+  "hud.coinflip.pick": "Heads or tails",
+  "hud.coinflip.pays": "Pays %sx"
+}

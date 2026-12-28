@@ -1,0 +1,27 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+group = 'com.example'
+version = '1.0.0'
+base.archivesName = 'coinflip'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = '21.1.252'
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+    }
+    mods {
+        coinflip { sourceSet sourceSets.main }
+    }
+}
+
+dependencies {
+    // Put the Let's Go Gambling! jar in libs/. It is loaded in the runs too. Import only com.letsgogambling.api from it.
+    implementation fileTree(dir: 'libs', include: '*.jar')
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

@@ -1,0 +1,45 @@
+name: Bug
+description: Something is broken or looks wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what should have happened? A screenshot or clip helps a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I make it happen?
+      placeholder: |
+        1. Sit down at a roulette table
+        2. ...
+  - type: input
+    id: version
+    attributes:
+      label: Mod version and NeoForge version
+      placeholder: Let's Go Gambling! 1.0.0, NeoForge 21.1.252
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where were you playing?
+      options:
+        - Singleplayer
+        - Someone's LAN world
+        - A server
+    validations:
+      required: true
+  - type: input
+    id: log
+    attributes:
+      label: Log or crash report
+      description: Upload logs/latest.log or the crash report to https://mclo.gs and paste the link here.
+  - type: input
+    id: pack
+    attributes:
+      label: Modpack or other mods
+      description: Does it still happen with only this mod installed?

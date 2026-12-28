@@ -1,0 +1,27 @@
+# Let's Go Gambling!
+
+Bug reports, ideas and the addon API for **Let's Go Gambling!**, a casino mod for Minecraft 1.21.1 on NeoForge.
+
+> The mod is not out yet. The download link will be here when it is.
+>
+> It uses in-game currency only. There is no real money in it, and no way to buy in or cash out.
+
+## Found a bug, or have an idea?
+
+[Open an issue](https://github.com/TooCoolCello/lets-go-gambling/issues/new/choose). Search the open ones first, in case
+somebody was faster. For a bug, upload `logs/latest.log` or the crash report to [mclo.gs](https://mclo.gs/) and paste the
+link.
+
+## Make your own game for it
+
+Your mod can add its own tables. The casino handles the seats, bets, limits, payouts and fairness checks, and you write the
+rules and draw the game. A simple game needs no code at all, only a JSON file in a data pack.
+
+- [API.md](API.md): how all of it works
+- [examples/coinflip](examples/coinflip): a small, complete game to copy
+
+## Licence
+
+What is in this repository is [MIT](LICENSE), and so is the mod's API (`com.letsgogambling.api`). Make what you like with
+them. The mod itself is not open source: all rights reserved, with permissions. You can use it on any server, in any modpack
+and in videos without asking.

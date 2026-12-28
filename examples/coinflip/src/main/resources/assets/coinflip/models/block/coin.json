@@ -1,0 +1,633 @@
+{
+  "credit": "Let's Go Gambling! sample addon: the coin",
+  "ambientocclusion": false,
+  "textures": {
+    "heads": "coinflip:block/coin_heads",
+    "tails": "coinflip:block/coin_tails",
+    "edge": "coinflip:block/coin_edge",
+    "particle": "coinflip:block/coin_heads"
+  },
+  "elements": [
+    {
+      "name": "Coin",
+      "from": [
+        6.0,
+        0.0,
+        6.0
+      ],
+      "to": [
+        10.0,
+        0.5,
+        10.0
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#heads"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#tails"
+        }
+      }
+    },
+    {
+      "name": "Edge",
+      "from": [
+        7.25,
+        0.0,
+        6.25
+      ],
+      "to": [
+        8.75,
+        0.5,
+        6.5
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "east": {
+          "uv": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "north": {
+          "uv": [
+            5,
+            0,
+            11,
+            1
+          ],
+          "texture": "#edge"
+        }
+      }
+    },
+    {
+      "name": "Edge",
+      "from": [
+        6.75,
+        0.0,
+        6.5
+      ],
+      "to": [
+        9.25,
+        0.5,
+        6.75
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "east": {
+          "uv": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "north": {
+          "uv": [
+            3,
+            0,
+            13,
+            1
+          ],
+          "texture": "#edge"
+        }
+      }
+    },
+    {
+      "name": "Edge",
+      "from": [
+        6.5,
+        0.0,
+        6.75
+      ],
+      "to": [
+        9.5,
+        0.5,
+        7.0
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            3,
+            0,
+            4,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "east": {
+          "uv": [
+            3,
+            0,
+            4,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "north": {
+          "uv": [
+            2,
+            0,
+            14,
+            1
+          ],
+          "texture": "#edge"
+        }
+      }
+    },
+    {
+      "name": "Edge",
+      "from": [
+        6.5,
+        0.0,
+        7.0
+      ],
+      "to": [
+        9.5,
+        0.5,
+        7.25
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            4,
+            0,
+            5,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "east": {
+          "uv": [
+            4,
+            0,
+            5,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "north": {
+          "uv": [
+            2,
+            0,
+            14,
+            1
+          ],
+          "texture": "#edge"
+        }
+      }
+    },
+    {
+      "name": "Edge",
+      "from": [
+        6.25,
+        0.0,
+        7.25
+      ],
+      "to": [
+        9.75,
+        0.5,
+        7.5
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            5,
+            0,
+            6,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "east": {
+          "uv": [
+            5,
+            0,
+            6,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "north": {
+          "uv": [
+            1,
+            0,
+            15,
+            1
+          ],
+          "texture": "#edge"
+        }
+      }
+    },
+    {
+      "name": "Edge",
+      "from": [
+        6.25,
+        0.0,
+        7.5
+      ],
+      "to": [
+        9.75,
+        0.5,
+        7.75
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            6,
+            0,
+            7,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "east": {
+          "uv": [
+            6,
+            0,
+            7,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "north": {
+          "uv": [
+            1,
+            0,
+            15,
+            1
+          ],
+          "texture": "#edge"
+        }
+      }
+    },
+    {
+      "name": "Edge",
+      "from": [
+        6.25,
+        0.0,
+        7.75
+      ],
+      "to": [
+        9.75,
+        0.5,
+        8.0
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            7,
+            0,
+            8,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "east": {
+          "uv": [
+            7,
+            0,
+            8,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "north": {
+          "uv": [
+            1,
+            0,
+            15,
+            1
+          ],
+          "texture": "#edge"
+        }
+      }
+    },
+    {
+      "name": "Edge",
+      "from": [
+        6.25,
+        0.0,
+        8.0
+      ],
+      "to": [
+        9.75,
+        0.5,
+        8.25
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            8,
+            0,
+            9,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "east": {
+          "uv": [
+            8,
+            0,
+            9,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "south": {
+          "uv": [
+            1,
+            0,
+            15,
+            1
+          ],
+          "texture": "#edge"
+        }
+      }
+    },
+    {
+      "name": "Edge",
+      "from": [
+        6.25,
+        0.0,
+        8.25
+      ],
+      "to": [
+        9.75,
+        0.5,
+        8.5
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            9,
+            0,
+            10,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "east": {
+          "uv": [
+            9,
+            0,
+            10,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "south": {
+          "uv": [
+            1,
+            0,
+            15,
+            1
+          ],
+          "texture": "#edge"
+        }
+      }
+    },
+    {
+      "name": "Edge",
+      "from": [
+        6.25,
+        0.0,
+        8.5
+      ],
+      "to": [
+        9.75,
+        0.5,
+        8.75
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            10,
+            0,
+            11,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "east": {
+          "uv": [
+            10,
+            0,
+            11,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "south": {
+          "uv": [
+            1,
+            0,
+            15,
+            1
+          ],
+          "texture": "#edge"
+        }
+      }
+    },
+    {
+      "name": "Edge",
+      "from": [
+        6.5,
+        0.0,
+        8.75
+      ],
+      "to": [
+        9.5,
+        0.5,
+        9.0
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            11,
+            0,
+            12,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "east": {
+          "uv": [
+            11,
+            0,
+            12,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "south": {
+          "uv": [
+            2,
+            0,
+            14,
+            1
+          ],
+          "texture": "#edge"
+        }
+      }
+    },
+    {
+      "name": "Edge",
+      "from": [
+        6.5,
+        0.0,
+        9.0
+      ],
+      "to": [
+        9.5,
+        0.5,
+        9.25
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            12,
+            0,
+            13,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "east": {
+          "uv": [
+            12,
+            0,
+            13,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "south": {
+          "uv": [
+            2,
+            0,
+            14,
+            1
+          ],
+          "texture": "#edge"
+        }
+      }
+    },
+    {
+      "name": "Edge",
+      "from": [
+        6.75,
+        0.0,
+        9.25
+      ],
+      "to": [
+        9.25,
+        0.5,
+        9.5
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            13,
+            0,
+            14,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "east": {
+          "uv": [
+            13,
+            0,
+            14,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "south": {
+          "uv": [
+            3,
+            0,
+            13,
+            1
+          ],
+          "texture": "#edge"
+        }
+      }
+    },
+    {
+      "name": "Edge",
+      "from": [
+        7.25,
+        0.0,
+        9.5
+      ],
+      "to": [
+        8.75,
+        0.5,
+        9.75
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            14,
+            0,
+            15,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "east": {
+          "uv": [
+            14,
+            0,
+            15,
+            1
+          ],
+          "texture": "#edge"
+        },
+        "south": {
+          "uv": [
+            5,
+            0,
+            11,
+            1
+          ],
+          "texture": "#edge"
+        }
+      }
+    }
+  ]
+}
