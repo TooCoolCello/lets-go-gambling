@@ -1,0 +1,42 @@
+# Keeps radio/youtube.json up to date (see radio/update.py).
+name: YouTube apps for the Casino Radio
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  # yt-dlp runs here, where nothing can be written to the repository
+  look:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      list: ${{ steps.list.outputs.list }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: pip install --pre yt-dlp
+      - run: python radio/update.py
+      - id: list
+        run: echo "list=$(python -c 'import json; print(json.dumps(json.load(open("radio/youtube.json"))))')" >> "$GITHUB_OUTPUT"
+
+  save:
+    needs: look
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          LIST: ${{ needs.look.outputs.list }}
+        run: |
+          python -c 'import json, os; l = json.loads(os.environ["LIST"]); assert l["clients"]; open("radio/youtube.json", "w").write(json.dumps(l, indent=2) + "\n")'
+          git diff --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -am 'Casino Radio: the YouTube apps of today'
+          git push

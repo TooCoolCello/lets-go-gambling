@@ -1,6 +1,6 @@
 # Let's Go Gambling! — Game API
 
-`api_version`: **2.6.0** (`com.letsgogambling.api.LetsGoGamblingApi.VERSION`)
+`api_version`: **2.7.0** (`com.letsgogambling.api.LetsGoGamblingApi.VERSION`)
 
 **Terms for addon authors.** This API and the Coin Flip sample are MIT ([LICENSE](LICENSE)): copy the sample,
 build on the API and ship your addon under any licence you like; keep the copyright line where you copy our code. The rest
@@ -202,6 +202,9 @@ Contents: [Compatibility policy](#compatibility-policy) · [Getting started](#ge
   `amount(view)` is null, and `go()`, the picture and
   the verb of the framework's Ready tile ("Spin", "Roll"; a `GameClient.Go(icon, name)`). By default a button, no question,
   false and "Ready", so a 2.5 addon and its test doubles compile and run unchanged. `actionsWidth` may be up to 460 (was 300).
+  **2.7.0**, an addition only: `Round.paused(player)`, why a player may start nothing new now (staff froze their account, a
+  break, a self-exclusion), ready to `tell` them, or null. A table-stakes game asks it before each new hand. By default null,
+  so a 2.6 addon and its test doubles compile and run unchanged.
 
 ## Getting started
 
@@ -247,7 +250,8 @@ LetsGoGamblingApi.register(GameType.builder("mymod", "coin_flip")
 ```
 
 Resources of the registering mod: the table layout `/<namespace>/tables/<id>.json` (seats, stool, cameras, felt), the hitboxes `/<namespace>/shapes/<block>.json`, the blockstate and part models of `<namespace>:<block>`, `textures/felt/<id>.png` unless `noFelt()`,
-lang `game.letsgogambling.<id>` and `block.<namespace>.<block>`, a loot table and a recipe. Game ids are global: choose one no
+lang `game.letsgogambling.<id>` and `block.<namespace>.<block>`, a loot table and a recipe. Add the block to `minecraft:wither_immune` and
+`minecraft:dragon_immune` too, as the mod's own tables are, or those bosses can end a round. Game ids are global: choose one no
 other mod uses (the registration of a duplicate throws). The framework registers the table's block and item; the Let's Go Gambling!
 creative tab lists only the mod's own tables, so add your item to a tab of your own
 (`BuildCreativeModeTabContentsEvent`) if you want one. The sample addon ships no recipe and no tab entry on purpose: it is
@@ -332,6 +336,8 @@ these calls, each one checked:
   `Game.heldFor(seat)` names who it is held for, and nobody else can sit there). `Round.commit(secret)` (1 to 64 bytes):
   the round's commitment becomes SHA-256 of your own secret, revealed at the end (poker commits a hash of its deck's
   salted card hashes and reveals only the cards shown).
+- `Round.paused(player)` (2.7): `buyIn` refuses a player who is frozen, on a break or self-excluded, but `pot` does not ask: before
+  each new hand, leave out whoever this is not null for and `tell` them why. The hand in play goes on, `cashOut` always works.
 - The client: `GameClient.amount(view)` sets the Bet control's range, `actions(view, hud, x, y)` (with `actionsWidth`)
   draws your own action bar in the bottom bar, `Hud.amount(cents)` sets the amount (bet-sizing shortcuts),
   `Draw.card(code, back, faceUp)` (2.2: `Draw.card(code, back, faceUp, argb)`, tinted) and `Draw.chips(cents, x, y, z, seed)` draw the casino's own cards and chip stacks;

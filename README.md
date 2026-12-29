@@ -20,6 +20,12 @@ rules and draw the game. A simple game needs no code at all, only a JSON file in
 - [API.md](API.md): how all of it works
 - [examples/coinflip](examples/coinflip): a small, complete game to copy
 
+## The Casino Radio's list
+
+The mod's Casino Radio plays the sound of YouTube videos. YouTube changes now and then which of its apps may ask for that, so
+[radio/youtube.json](radio/youtube.json) lists the ones that work, checked every day against
+[yt-dlp](https://github.com/yt-dlp/yt-dlp). A game whose own list has stopped working reads this one, with no update to the mod.
+
 ## Licence
 
 What is in this repository is [MIT](LICENSE), and so is the mod's API (`com.letsgogambling.api`). Make what you like with
