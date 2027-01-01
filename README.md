@@ -20,11 +20,19 @@ rules and draw the game. A simple game needs no code at all, only a JSON file in
 - [API.md](API.md): how all of it works
 - [examples/coinflip](examples/coinflip): a small, complete game to copy
 
+## Running a server
+
+The Casino Handbook in the game covers the everyday things. The longer guides are here:
+
+- [docs/CONFIG_REFERENCE.md](docs/CONFIG_REFERENCE.md): every option, what it accepts and its value in each preset
+- [docs/DATABASE.md](docs/DATABASE.md): balances in SQLite, MySQL or MariaDB, shared between servers
+- [docs/kubejs](docs/kubejs/README.md): KubeJS scripts, FTB Quests, and big wins on Discord
+
 ## The Casino Radio's list
 
 The mod's Casino Radio plays the sound of YouTube videos. YouTube changes now and then which of its apps may ask for that, so
 [radio/youtube.json](radio/youtube.json) lists the ones that work, checked every day against
-[yt-dlp](https://github.com/yt-dlp/yt-dlp). A game whose own list has stopped working reads this one, with no update to the mod.
+[yt-dlp](https://github.com/yt-dlp/yt-dlp). Every game reads this list, so a change here reaches the radio with no update to the mod.
 
 ## Licence
 

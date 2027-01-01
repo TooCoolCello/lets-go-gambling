@@ -1,0 +1,56 @@
+{
+	id: "4852000000000001"
+	group: ""
+	order_index: 0
+	filename: "high_roller"
+	title: "Let's Go Gambling!"
+	icon: { id: "letsgogambling:crate_key", count: 1 }
+	default_quest_shape: ""
+	quests: [
+		{
+			id: "4852000000000101"
+			x: 0.0d
+			y: 0.0d
+			title: "Lucky streak"
+			description: ["Win 3 rounds at any casino table.", "", "The KubeJS path: a Custom task that kubejs/server_scripts/letsgogambling_ftbquests.js counts from LetsGoGamblingEvents.win (FTB XMod Compat), and a Custom reward the script pays through LetsGoGambling.credit (refused unless scripts.maxDollarsPerDay allows it)."]
+			tasks: [{ id: "4852000000000201", type: "custom", title: "Win 3 rounds (KubeJS)" }]
+			rewards: [{ id: "4852000000000301", type: "custom" }]
+		}
+		{
+			id: "4852000000000102"
+			x: 2.0d
+			y: 0.0d
+			title: "Big spender"
+			description: ["Wager $50 at any game.", "", "A native Let's Go Gambling! task (type letsgogambling:casino, mode wagered): no script needed."]
+			tasks: [{ id: "4852000000000202", type: "letsgogambling:casino", mode: "wagered", value: 50.0d }]
+			rewards: [{ id: "4852000000000302", type: "xp", xp: 50 }]
+		}
+		{
+			id: "4852000000000103"
+			x: 4.0d
+			y: 0.0d
+			title: "Double up"
+			description: ["Win at least twice your stake in one round at a Game Table (native task, mode multiplier)."]
+			tasks: [{ id: "4852000000000203", type: "letsgogambling:casino", mode: "multiplier", game: "game_table", value: 2.0d }]
+			rewards: [{ id: "4852000000000303", type: "xp", xp: 50 }]
+		}
+		{
+			id: "4852000000000104"
+			x: 6.0d
+			y: 0.0d
+			title: "Key finder"
+			description: ["Earn a Crate Key by playing: mining, fighting, fishing, exploring or at the tables (native task, mode keys)."]
+			tasks: [{ id: "4852000000000204", type: "letsgogambling:casino", mode: "keys", value: 1.0d }]
+			rewards: [{ id: "4852000000000304", type: "xp", xp: 50 }]
+		}
+		{
+			id: "4852000000000105"
+			x: 8.0d
+			y: 0.0d
+			title: "Regular"
+			description: ["Win 2 rounds at a Game Table (native task, mode rounds_won)."]
+			tasks: [{ id: "4852000000000205", type: "letsgogambling:casino", mode: "rounds_won", game: "game_table", value: 2.0d }]
+			rewards: [{ id: "4852000000000305", type: "xp", xp: 50 }]
+		}
+	]
+}

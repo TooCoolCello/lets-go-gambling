@@ -561,7 +561,7 @@ public final class CoinFlipClient implements GameClient {
   `BetView.returned` already is what was paid.
 - `View.colours(set)` (1.9): your colours that tell things apart by hue (each seat's ball, a tier) as this player's
   colour-blind mode draws them: the same array when that vision tells them apart, else colour-blind-safe ones. Keep the
-  array (the answer is cached by it). Plinko's balls use it. Add a shape, a letter or a number too where a colour means
+  array (the answer is cached by it). Arm Wrestling's seats use it. Add a shape, a letter or a number too where a colour means
   something: the mode cannot see your art.
 - `View.cues()` (1.10): this player's colour-blind mode is on: draw those marks now (the mod's tables draw theirs only
   then). Plinko numbers each ball, and each seat's drop position, with the seat.

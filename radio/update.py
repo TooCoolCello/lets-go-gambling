@@ -1,5 +1,5 @@
 """Brings youtube.json up to date: the YouTube apps that yt-dlp knows to give out a video's sound without a login, a token or
-running YouTube's own scripts. The mod's Casino Radio asks YouTube as one of them, and reads this list when its own is out of date.
+running YouTube's own scripts. The mod's Casino Radio asks YouTube as one of them. It has no list of its own: every game reads this one.
 
     pip install --pre yt-dlp
     python radio/update.py
